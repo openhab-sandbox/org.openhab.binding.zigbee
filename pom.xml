@@ -4,7 +4,7 @@
   <parent>
     <groupId>org.openhab.addons</groupId>
     <artifactId>org.openhab.addons.reactor</artifactId>
-    <version>5.3.0.M5</version>
+    <version>5.3.0.M6</version>
     <relativePath/>
   </parent>
 
@@ -334,9 +334,9 @@ Import-Package: \\
 
   <repositories>
     <repository>
-      <id>jcenter</id>
-      <name>JCenter Repository</name>
-      <url>https://jcenter.bintray.com</url>
+      <id>openhab-artifactory-milestone</id>
+      <name>JFrog Artifactory Milestone Repository</name>
+      <url>https://openhab.jfrog.io/openhab/libs-milestone</url>
       <releases>
         <enabled>true</enabled>
         <updatePolicy>never</updatePolicy>
@@ -373,8 +373,8 @@ Import-Package: \\
 
   <pluginRepositories>
     <pluginRepository>
-      <id>jcenter</id>
-      <url>https://jcenter.bintray.com</url>
+      <id>openhab-artifactory-milestone</id>
+      <url>https://openhab.jfrog.io/openhab/libs-milestone</url>
     </pluginRepository>
     <pluginRepository>
       <id>openhab-artifactory-release</id>
